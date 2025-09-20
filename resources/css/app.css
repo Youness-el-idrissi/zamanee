@@ -1,0 +1,16 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+/* Forcer le scroll interne de la modale si des styles tiers ont tout cassé */
+.modal-dialog-scrollable .modal-body {
+    overflow-y: auto;
+    /* Ajuste selon la taille de ton header/footer */
+    max-height: calc(100vh - 10rem);
+  }
+
+  /* Bonus: sur petits écrans, on prend toute la hauteur */
+  @media (max-width: 576px) {
+    .modal-dialog-scrollable .modal-body {
+      max-height: calc(100vh - 7rem);
+    }
+  }
